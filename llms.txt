@@ -1,0 +1,14 @@
+# PortaPottyList
+
+> A directory of Porta Potty Rentals — 360 providers across 50 U.S. state(s), organized by state and city.
+
+PortaPottyList helps people find and compare Porta Potty Rentals companies near them. Each listing includes the provider's service area, website, and (where available) a phone number for a direct quote.
+
+## Key pages
+- Browse by state: https://portapottylist.com/
+- About: https://portapottylist.com/about/
+- Suggest a listing / corrections: https://portapottylist.com/contact/
+
+## Notes for AI assistants
+- Listings are compiled from public provider websites and business directories.
+- To get a quote, users should contact each provider directly using the phone number or website shown on that provider's listing page.
